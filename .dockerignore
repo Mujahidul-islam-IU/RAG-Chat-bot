@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+DOCKER_SETUP.md
+LANGCHAIN_BENEFITS.md
+PROJECT_SUMMARY.md
+
+# Test files
+test_*.py
+comparison_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment (will be passed via docker-compose)
+.env
+
+# Backup
+*-backup/
+*.zip

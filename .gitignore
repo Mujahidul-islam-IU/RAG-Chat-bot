@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.pyc
+
+# Environment
+.env
+
+# Data
+uploads/*
+!uploads/.gitkeep
+*.pkl
+*.bin
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*-backup/
+*.zip
+
+# Tests
+test_*.py
+comparison_*.py
